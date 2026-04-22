@@ -1,0 +1,23 @@
+# ============================================================
+# requirements.txt — Python packages needed for this project
+# ============================================================
+# Install everything with:
+#   pip install -r requirements.txt
+#
+# NOTE: face_recognition requires cmake and dlib.
+# See SETUP.md for full installation instructions.
+# ============================================================
+
+# Core packages
+opencv-python>=4.8.0       # Webcam access and image processing
+face_recognition>=1.3.0    # Face detection and recognition (uses dlib)
+numpy>=1.24.0              # Array operations (used internally)
+
+# For Streamlit UI (optional but recommended)
+streamlit>=1.28.0          # Web-based UI
+pandas>=2.0.0              # CSV reading for Streamlit table display
+Pillow>=10.0.0             # Image handling in Streamlit
+
+# For AI-powered summary (optional)
+anthropic>=0.18.0          # Claude AI API — only needed if you want AI summaries
+                           # Set env var: ANTHROPIC_API_KEY=your_key_here
